@@ -100,6 +100,7 @@
       "prato-21.jpg"
     ],
     "tv1_almoco_util": [
+      "pronta-tv-22.jpg",
       "pronta-tv-26.jpg",
       "pronta-tv-24.jpg",
       "promo-wagyu-coxao-mole.jpg",
@@ -214,6 +215,7 @@
       "pronta-tv-26.jpg"
     ],
     "tv2_almoco_util": [
+      "pronta-tv-22.jpg",
       "pronta-tv-09.jpg",
       "pronta-tv-26.jpg",
       "pronta-tv-03.jpg",
@@ -227,6 +229,7 @@
       "pronta-tv-24.jpg"
     ],
     "tv4_almoco_util": [
+      "pronta-tv-22.jpg",
       "pronta-tv-24.jpg",
       "pronta-tv-04.jpg",
       "pronta-tv-02.jpg",
@@ -240,6 +243,7 @@
       "pronta-tv-26.jpg"
     ],
     "tv4_almoco_fds": [
+      "pronta-tv-22.jpg",
       "pronta-tv-19.jpg",
       "pronta-tv-17.jpg",
       "pronta-tv-18.jpg",
@@ -384,13 +388,72 @@
       "prato-21.jpg",
       "prato-16.jpg",
       "pronta-raquete-15.jpg"
+    ],
+    "tv1_almoco_fds_pizzas": [
+      "pronta-tv-22.jpg",
+      "pronta-tv-26.jpg",
+      "promo-wagyu-coxao-mole.jpg",
+      "prato-28.jpg",
+      "pronta-tv-25.jpg",
+      "pronta-raquete-01.jpg",
+      "pronta-tv-24.jpg",
+      "pronta-raquete-02.jpg",
+      "pronta-tv-26.jpg",
+      "pronta-raquete-03.jpg",
+      "pronta-raquete-04.jpg",
+      "pronta-raquete-05.jpg",
+      "pronta-raquete-06.jpg",
+      "pronta-tv-23.jpg"
+    ],
+    "tv2_almoco_fds": [
+      "pronta-tv-22.jpg",
+      "prato-31.jpg",
+      "pronta-tv-25.jpg",
+      "pronta-tv-26.jpg",
+      "pronta-tv-24.jpg",
+      "promo-wagyu-coxao-mole.jpg",
+      "prato-27.jpg",
+      "prato-34.jpg",
+      "prato-24.jpg",
+      "prato-25.jpg",
+      "prato-32.jpg",
+      "pronta-tv-26.jpg",
+      "prato-33.jpg",
+      "pronta-tv-23.jpg",
+      "prato-35.jpg",
+      "prato-38.jpg",
+      "prato-37.jpg"
+    ],
+    "tv3_almoco": [
+      "pronta-tv-22.jpg",
+      "pronta-raquete-03.jpg",
+      "pronta-tv-23.jpg",
+      "pronta-raquete-04.jpg",
+      "pronta-tv-26.jpg",
+      "pronta-raquete-05.jpg",
+      "pronta-raquete-06.jpg",
+      "promo-wagyu-coxao-mole.jpg",
+      "pronta-tv-24.jpg",
+      "pronta-tv-25.jpg",
+      "pronta-tv-26.jpg",
+      "pronta-raquete-01.jpg",
+      "pronta-raquete-02.jpg"
+    ],
+    "tv7_almoco": [
+      "pronta-tv-22.jpg",
+      "pronta-tv-23.jpg",
+      "pronta-tv-26.jpg",
+      "pronta-tv-14.jpg",
+      "pronta-tv-24.jpg",
+      "promo-wagyu-coxao-mole.jpg",
+      "pronta-tv-26.jpg"
     ]
   },
   "porTv": {
     "1": {
       "almoco": {
         "util": "tv1_almoco_util",
-        "fds_feriado": "tv1_pizzas"
+        "fds_feriado": "tv1_almoco_fds_pizzas"
       },
       "noite": {
         "util": "tv1_pizzas",
@@ -400,7 +463,7 @@
     "2": {
       "almoco": {
         "util": "tv2_almoco_util",
-        "fds_feriado": "tv2"
+        "fds_feriado": "tv2_almoco_fds"
       },
       "noite": {
         "util": "tv2",
@@ -409,8 +472,8 @@
     },
     "3": {
       "almoco": {
-        "util": "tv3_pizzas",
-        "fds_feriado": "tv3_pizzas"
+        "util": "tv3_almoco",
+        "fds_feriado": "tv3_almoco"
       },
       "noite": {
         "util": "tv3_pizzas",
@@ -449,8 +512,8 @@
     },
     "7": {
       "almoco": {
-        "util": "tv7_vitrine",
-        "fds_feriado": "tv7_vitrine"
+        "util": "tv7_almoco",
+        "fds_feriado": "tv7_almoco"
       },
       "noite": {
         "util": "tv7_vitrine",
@@ -468,7 +531,7 @@
     }
   ],
   "videoDaPlaylist": {
-    "tv1_almoco_util": "video-tv1-almoco-util-2911b.mp4",
+    "tv1_almoco_util": "video-tv1-almoco-util-3011.mp4",
     "tv1_almoco_fds_feriado": "video-tv1-almoco-fds-feriado.mp4",
     "tv1_noite_util": "video-tv1-noite-util.mp4",
     "tv1_noite_fds_feriado": "video-tv1-noite-fds-feriado.mp4"
