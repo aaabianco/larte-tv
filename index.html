@@ -144,7 +144,30 @@
   /** Materializa a playlist corrente a partir do manifesto (ou do nome cru). */
   function montarSlides(nome) {
     const arquivos = (grade?.playlists || {})[nome] || [];
-    return arquivos.map((a) => ({ arquivo: a, segundos: manifesto.get(a) ?? SEGUNDOS_PADRAO }));
+    return arquivos.filter(noAr).map((a) => ({ arquivo: a, segundos: manifesto.get(a) ?? SEGUNDOS_PADRAO }));
+  }
+
+  /**
+   * FOTO COM DIA E HORA (o dono, 01/12: "pastel só à tarde e feriados; virado
+   * só na segunda e quinta").
+   *
+   * grade.json → "regras": { "foto.jpg": { dias, de, ate, feriados, datas } }
+   * - dias: 0=domingo .. 6=sábado; de/ate: HH:MM; datas: AAAA-MM-DD;
+   * - feriados: true → no feriado (feriados.json) a foto vale o dia inteiro.
+   * Foto sem regra fica no ar sempre, como antes.
+   */
+  function noAr(arquivo) {
+    const r = ((grade && grade.regras) || {})[arquivo];
+    if (!r) return true;
+    const d = agora();
+    const hoje = dataISO(d);
+    if (r.feriados && feriados.has(hoje)) return true;
+    if (Array.isArray(r.datas) && !r.datas.includes(hoje)) return false;
+    if (Array.isArray(r.dias) && !r.dias.includes(d.getDay())) return false;
+    const min = d.getHours() * 60 + d.getMinutes();
+    if (r.de && min < minutos(r.de)) return false;
+    if (r.ate && min >= minutos(r.ate)) return false;
+    return true;
   }
 
   /**
