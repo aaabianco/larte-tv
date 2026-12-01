@@ -40,6 +40,7 @@
       "pronta-tv-06.jpg",
       "pronta-tv-09.jpg",
       "pronta-tv-26.jpg",
+      "pronta-tv-27.jpg",
       "pronta-tv-03.jpg"
     ],
     "almoco_fds": [
@@ -54,6 +55,7 @@
       "prato-16.jpg",
       "pronta-tv-24.jpg",
       "pronta-tv-26.jpg",
+      "pronta-tv-27.jpg",
       "prato-21.jpg"
     ],
     "noite_util": [
@@ -68,6 +70,7 @@
       "pronta-tv-24.jpg",
       "pronta-tv-19.jpg",
       "pronta-tv-26.jpg",
+      "pronta-tv-27.jpg",
       "pronta-tv-17.jpg"
     ],
     "noite_fds": [
@@ -82,6 +85,7 @@
       "prato-16.jpg",
       "pronta-tv-24.jpg",
       "pronta-tv-26.jpg",
+      "pronta-tv-27.jpg",
       "pronta-raquete-15.jpg"
     ],
     "tv6_almoco_fds_feriado": [
@@ -94,6 +98,7 @@
       "pronta-tv-18.jpg",
       "prato-30.jpg",
       "pronta-tv-26.jpg",
+      "pronta-tv-27.jpg",
       "pronta-tv-23.jpg",
       "prato-16.jpg",
       "prato-21.jpg"
@@ -108,6 +113,7 @@
       "pronta-tv-02.jpg",
       "pronta-tv-26.jpg",
       "pronta-tv-12.jpg",
+      "pronta-tv-27.jpg",
       "pronta-tv-23.jpg",
       "pronta-tv-06.jpg",
       "pronta-tv-09.jpg",
@@ -122,6 +128,7 @@
       "pronta-tv-19.jpg",
       "pronta-tv-17.jpg",
       "pronta-tv-26.jpg",
+      "pronta-tv-27.jpg",
       "pronta-tv-18.jpg",
       "pronta-tv-23.jpg",
       "prato-30.jpg",
@@ -137,6 +144,7 @@
       "pronta-raquete-01.jpg",
       "prato-30.jpg",
       "pronta-tv-26.jpg",
+      "pronta-tv-27.jpg",
       "prato-21.jpg",
       "pronta-raquete-16.jpg",
       "pronta-tv-23.jpg",
@@ -152,6 +160,7 @@
       "pronta-raquete-02.jpg",
       "pronta-raquete-06.jpg",
       "pronta-tv-26.jpg",
+      "pronta-tv-27.jpg",
       "pronta-raquete-04.jpg",
       "prato-21.jpg",
       "prato-16.jpg",
@@ -170,6 +179,7 @@
       "prato-32.jpg",
       "pronta-tv-26.jpg",
       "prato-33.jpg",
+      "pronta-tv-27.jpg",
       "pronta-tv-23.jpg",
       "prato-35.jpg",
       "prato-38.jpg",
@@ -183,6 +193,7 @@
       "pronta-tv-24.jpg",
       "pronta-raquete-02.jpg",
       "pronta-tv-26.jpg",
+      "pronta-tv-27.jpg",
       "pronta-raquete-03.jpg",
       "pronta-raquete-04.jpg",
       "pronta-raquete-05.jpg",
@@ -200,9 +211,11 @@
       "pronta-tv-25.jpg",
       "pronta-tv-26.jpg",
       "pronta-raquete-01.jpg",
+      "pronta-tv-27.jpg",
       "pronta-raquete-02.jpg"
     ],
     "tv7_vitrine": [
+      "pronta-tv-27.jpg",
       "pronta-tv-23.jpg",
       "pronta-tv-26.jpg",
       "pronta-tv-14.jpg",
@@ -220,10 +233,12 @@
       "pronta-tv-02.jpg",
       "pronta-tv-26.jpg",
       "pronta-tv-12.jpg",
+      "pronta-tv-27.jpg",
       "pronta-tv-06.jpg",
       "pronta-tv-24.jpg"
     ],
     "tv4_almoco_util": [
+      "pronta-tv-27.jpg",
       "pronta-tv-22.jpg",
       "promo-chuck-eye-roll.jpg",
       "pronta-tv-24.jpg",
@@ -238,6 +253,7 @@
       "pronta-tv-26.jpg"
     ],
     "tv4_almoco_fds": [
+      "pronta-tv-27.jpg",
       "pronta-tv-22.jpg",
       "promo-chuck-eye-roll.jpg",
       "pronta-tv-19.jpg",
@@ -254,6 +270,7 @@
       "pronta-tv-26.jpg"
     ],
     "tv4_noite_util": [
+      "pronta-tv-27.jpg",
       "pronta-raquete-01.jpg",
       "prato-30.jpg",
       "prato-21.jpg",
@@ -268,6 +285,7 @@
       "pronta-tv-26.jpg"
     ],
     "tv4_noite_fds": [
+      "pronta-tv-27.jpg",
       "pronta-tv-24.jpg",
       "pronta-raquete-02.jpg",
       "pronta-raquete-06.jpg",
@@ -287,6 +305,7 @@
       "pronta-tv-04.jpg",
       "pronta-tv-02.jpg",
       "pronta-tv-12.jpg",
+      "pronta-tv-27.jpg",
       "pronta-tv-24.jpg",
       "pronta-tv-26.jpg",
       "pronta-tv-06.jpg",
@@ -301,6 +320,7 @@
       "pronta-tv-23.jpg",
       "pronta-tv-17.jpg",
       "pronta-tv-26.jpg",
+      "pronta-tv-27.jpg",
       "pronta-tv-18.jpg",
       "pronta-tv-24.jpg",
       "prato-30.jpg",
@@ -315,6 +335,7 @@
       "pronta-tv-24.jpg",
       "prato-30.jpg",
       "pronta-tv-26.jpg",
+      "pronta-tv-27.jpg",
       "prato-21.jpg",
       "pronta-raquete-16.jpg",
       "pronta-tv-19.jpg",
@@ -329,6 +350,7 @@
       "pronta-tv-24.jpg",
       "pronta-raquete-06.jpg",
       "pronta-tv-26.jpg",
+      "pronta-tv-27.jpg",
       "pronta-raquete-04.jpg",
       "prato-21.jpg",
       "prato-16.jpg",
@@ -342,6 +364,7 @@
       "pronta-tv-12.jpg",
       "pronta-tv-06.jpg",
       "pronta-tv-23.jpg",
+      "pronta-tv-27.jpg",
       "pronta-tv-09.jpg",
       "pronta-tv-26.jpg",
       "pronta-tv-03.jpg",
@@ -357,6 +380,7 @@
       "prato-21.jpg",
       "pronta-tv-24.jpg",
       "pronta-tv-26.jpg",
+      "pronta-tv-27.jpg",
       "pronta-raquete-16.jpg",
       "pronta-tv-19.jpg",
       "pronta-tv-17.jpg"
@@ -371,6 +395,7 @@
       "pronta-raquete-04.jpg",
       "pronta-tv-24.jpg",
       "pronta-tv-26.jpg",
+      "pronta-tv-27.jpg",
       "prato-21.jpg",
       "prato-16.jpg",
       "pronta-raquete-15.jpg"
@@ -386,6 +411,7 @@
       "pronta-raquete-02.jpg",
       "pronta-tv-26.jpg",
       "pronta-raquete-03.jpg",
+      "pronta-tv-27.jpg",
       "pronta-raquete-04.jpg",
       "pronta-raquete-05.jpg",
       "pronta-raquete-06.jpg",
@@ -405,6 +431,7 @@
       "prato-32.jpg",
       "pronta-tv-26.jpg",
       "prato-33.jpg",
+      "pronta-tv-27.jpg",
       "pronta-tv-23.jpg",
       "prato-35.jpg",
       "prato-38.jpg",
@@ -423,9 +450,11 @@
       "pronta-tv-25.jpg",
       "pronta-tv-26.jpg",
       "pronta-raquete-01.jpg",
+      "pronta-tv-27.jpg",
       "pronta-raquete-02.jpg"
     ],
     "tv7_almoco": [
+      "pronta-tv-27.jpg",
       "pronta-tv-22.jpg",
       "promo-chuck-eye-roll.jpg",
       "pronta-tv-23.jpg",
@@ -509,7 +538,7 @@
   },
   "videos": [],
   "regras": {
-    "_comentario": "o dono 01/12: pastel só à tarde (14-18h) e o dia inteiro nos feriados; virado só segunda e quinta (Wagyu acabou 01/12: fora de todas as TVs)",
+    "_comentario": "o dono 01/12: pastel só à tarde (14-18h) e o dia inteiro nos feriados; virado só segunda e quinta (Wagyu acabou 01/12: fora de todas as TVs); Bobó de Camarão (pronta-tv-27, R$79) só depois das 14h (o dono, 01/12)",
     "pronta-tv-26.jpg": {
       "de": "14:00",
       "ate": "18:00",
@@ -520,6 +549,9 @@
         1,
         4
       ]
+    },
+    "pronta-tv-27.jpg": {
+      "de": "14:00"
     }
   }
 }
