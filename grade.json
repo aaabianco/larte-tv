@@ -23,9 +23,7 @@
   },
   "playlists": {
     "promo": [
-      "pronta-raquete-12.jpg",
-      "pronta-raquete-11.jpg",
-      "pronta-raquete-13.jpg"
+      "pronta-raquete-12.jpg"
     ],
     "institucional": [
       "institucional.jpg"
@@ -85,8 +83,7 @@
       "prato-16.jpg",
       "pronta-tv-24.jpg",
       "pronta-tv-26.jpg",
-      "pronta-tv-27.jpg",
-      "pronta-raquete-15.jpg"
+      "pronta-tv-27.jpg"
     ],
     "tv6_almoco_fds_feriado": [
       "pronta-tv-13.jpg",
@@ -164,8 +161,7 @@
       "pronta-raquete-04.jpg",
       "prato-21.jpg",
       "prato-16.jpg",
-      "pronta-tv-28.jpg",
-      "pronta-raquete-15.jpg"
+      "pronta-tv-28.jpg"
     ],
     "tv2": [
       "prato-31.jpg",
@@ -293,7 +289,6 @@
       "prato-21.jpg",
       "pronta-tv-26.jpg",
       "prato-16.jpg",
-      "pronta-raquete-15.jpg",
       "pronta-tv-28.jpg",
       "pronta-tv-13.jpg",
       "pronta-tv-02.jpg",
@@ -354,7 +349,6 @@
       "pronta-raquete-04.jpg",
       "prato-21.jpg",
       "prato-16.jpg",
-      "pronta-raquete-15.jpg",
       "pronta-tv-28.jpg"
     ],
     "tv6_almoco_util": [
@@ -397,8 +391,7 @@
       "pronta-tv-26.jpg",
       "pronta-tv-27.jpg",
       "prato-21.jpg",
-      "prato-16.jpg",
-      "pronta-raquete-15.jpg"
+      "prato-16.jpg"
     ],
     "tv1_almoco_fds_pizzas": [
       "pronta-tv-22.jpg",
@@ -538,7 +531,7 @@
   },
   "videos": [],
   "regras": {
-    "_comentario": "o dono 01/12: pastel só à tarde (14-18h) e o dia inteiro nos feriados; virado só segunda e quinta (Wagyu acabou 01/12: fora de todas as TVs); Bobó de Camarão (pronta-tv-27, R$79) só depois das 14h (o dono, 01/12)",
+    "_comentario": "o dono 01/12: pastel só à tarde (14-18h) e o dia inteiro nos feriados; virado só segunda e quinta (Wagyu acabou 01/12: fora de todas as TVs); Bobó de Camarão (pronta-tv-27, R$79) só depois das 14h (o dono, 01/12); o dono 03/12: pizzas e raquetes só a partir das 14h; precos = os da arvore (Rotolino 39 na foto x 49 no sistema, Frito al Mare fora de venda e Combo Pani Burger sem item: fora das TVs)",
     "pronta-tv-26.jpg": {
       "de": "14:00",
       "ate": "18:00",
@@ -551,6 +544,24 @@
       ]
     },
     "pronta-tv-27.jpg": {
+      "de": "14:00"
+    },
+    "pronta-raquete-01.jpg": {
+      "de": "14:00"
+    },
+    "pronta-raquete-02.jpg": {
+      "de": "14:00"
+    },
+    "pronta-raquete-03.jpg": {
+      "de": "14:00"
+    },
+    "pronta-raquete-04.jpg": {
+      "de": "14:00"
+    },
+    "pronta-raquete-05.jpg": {
+      "de": "14:00"
+    },
+    "pronta-raquete-06.jpg": {
       "de": "14:00"
     }
   }
