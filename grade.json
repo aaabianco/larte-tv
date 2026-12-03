@@ -396,16 +396,22 @@
     "tv1_almoco_fds_pizzas": [
       "pronta-tv-22.jpg",
       "promo-chuck-eye-roll.jpg",
+      "pronta-tv-04.jpg",
       "pronta-tv-26.jpg",
       "prato-28.jpg",
+      "pronta-tv-02.jpg",
       "pronta-tv-25.jpg",
       "pronta-raquete-01.jpg",
+      "pronta-tv-13.jpg",
       "pronta-tv-24.jpg",
       "pronta-raquete-02.jpg",
+      "pronta-tv-12.jpg",
       "pronta-tv-26.jpg",
       "pronta-raquete-03.jpg",
+      "pronta-tv-06.jpg",
       "pronta-tv-27.jpg",
       "pronta-raquete-04.jpg",
+      "pronta-tv-09.jpg",
       "pronta-raquete-05.jpg",
       "pronta-raquete-06.jpg",
       "pronta-tv-28.jpg"
@@ -433,28 +439,40 @@
     "tv3_almoco": [
       "pronta-tv-22.jpg",
       "promo-chuck-eye-roll.jpg",
+      "pronta-tv-04.jpg",
       "pronta-raquete-03.jpg",
       "pronta-tv-28.jpg",
+      "pronta-tv-02.jpg",
       "pronta-raquete-04.jpg",
       "pronta-tv-26.jpg",
+      "pronta-tv-13.jpg",
       "pronta-raquete-05.jpg",
       "pronta-raquete-06.jpg",
+      "pronta-tv-12.jpg",
       "pronta-tv-24.jpg",
       "pronta-tv-25.jpg",
+      "pronta-tv-06.jpg",
       "pronta-tv-26.jpg",
       "pronta-raquete-01.jpg",
+      "pronta-tv-09.jpg",
       "pronta-tv-27.jpg",
       "pronta-raquete-02.jpg"
     ],
     "tv7_almoco": [
       "pronta-tv-27.jpg",
       "pronta-tv-22.jpg",
+      "pronta-tv-04.jpg",
       "promo-chuck-eye-roll.jpg",
       "pronta-tv-28.jpg",
+      "pronta-tv-02.jpg",
       "pronta-tv-26.jpg",
       "pronta-tv-14.jpg",
+      "pronta-tv-13.jpg",
       "pronta-tv-24.jpg",
-      "pronta-tv-26.jpg"
+      "pronta-tv-26.jpg",
+      "pronta-tv-12.jpg",
+      "pronta-tv-06.jpg",
+      "pronta-tv-09.jpg"
     ]
   },
   "porTv": {
@@ -531,7 +549,7 @@
   },
   "videos": [],
   "regras": {
-    "_comentario": "o dono 01/12: pastel só à tarde (14-18h) e o dia inteiro nos feriados; virado só segunda e quinta (Wagyu acabou 01/12: fora de todas as TVs); Bobó de Camarão (pronta-tv-27, R$79) só depois das 14h (o dono, 01/12); o dono 03/12: pizzas e raquetes só a partir das 14h; precos = os da arvore (Rotolino 39 na foto x 49 no sistema, Frito al Mare fora de venda e Combo Pani Burger sem item: fora das TVs)",
+    "_comentario": "o dono 01/12: pastel só à tarde (14-18h) e o dia inteiro nos feriados; virado só segunda e quinta (Wagyu acabou 01/12: fora de todas as TVs); Bobó de Camarão (pronta-tv-27, R$79) só depois das 14h (o dono, 01/12); o dono 03/12: pizzas e raquetes só a partir das 14h; precos = os da arvore (Rotolino 39 na foto x 49 no sistema, Frito al Mare fora de venda e Combo Pani Burger sem item: fora das TVs); 03/12 executivos conferidos com a arvore (Parm. Frango 42, Strog. Alcatra 46, Strog. Frango 42, Alfredo 44, Panqueca 39, Burro e Salvia 39) no almoco das TVs 1 fds, 3 e 7",
     "pronta-tv-26.jpg": {
       "de": "14:00",
       "ate": "18:00",
