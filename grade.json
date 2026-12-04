@@ -30,6 +30,7 @@
     ],
     "almoco_util": [
       "pronta-tv-28.jpg",
+      "pronta-raquete-18.jpg",
       "pronta-tv-04.jpg",
       "pronta-tv-02.jpg",
       "pronta-tv-26.jpg",
@@ -45,6 +46,7 @@
     ],
     "almoco_fds": [
       "pronta-tv-13.jpg",
+      "pronta-raquete-18.jpg",
       "pronta-tv-02.jpg",
       "pronta-tv-19.jpg",
       "pronta-tv-17.jpg",
@@ -62,6 +64,7 @@
     ],
     "noite_util": [
       "pronta-tv-13.jpg",
+      "pronta-raquete-18.jpg",
       "pronta-tv-02.jpg",
       "pronta-tv-28.jpg",
       "pronta-raquete-01.jpg",
@@ -80,6 +83,7 @@
     "noite_fds": [
       "pronta-tv-13.jpg",
       "pronta-tv-02.jpg",
+      "pronta-raquete-18.jpg",
       "pronta-raquete-02.jpg",
       "pronta-tv-28.jpg",
       "pronta-tv-26.jpg",
@@ -108,6 +112,7 @@
       "pronta-tv-27.jpg",
       "pronta-tv-28.jpg",
       "prato-16.jpg",
+      "pronta-raquete-18.jpg",
       "prato-21.jpg"
     ],
     "tv1_almoco_util": [
@@ -126,6 +131,7 @@
       "pronta-tv-28.jpg",
       "pronta-tv-06.jpg",
       "pronta-tv-09.jpg",
+      "pronta-raquete-18.jpg",
       "pronta-tv-03.jpg"
     ],
     "tv1_almoco_fds_feriado": [
@@ -142,6 +148,7 @@
       "pronta-tv-27.jpg",
       "pronta-tv-18.jpg",
       "pronta-tv-28.jpg",
+      "pronta-raquete-18.jpg",
       "prato-30.jpg",
       "prato-16.jpg",
       "prato-21.jpg"
@@ -160,6 +167,7 @@
       "pronta-tv-27.jpg",
       "prato-21.jpg",
       "pronta-raquete-16.jpg",
+      "pronta-raquete-18.jpg",
       "pronta-tv-28.jpg",
       "pronta-tv-19.jpg",
       "pronta-tv-17.jpg"
@@ -177,6 +185,7 @@
       "pronta-tv-26.jpg",
       "pronta-tv-27.jpg",
       "pronta-raquete-04.jpg",
+      "pronta-raquete-18.jpg",
       "prato-21.jpg",
       "prato-16.jpg",
       "pronta-tv-28.jpg"
@@ -199,6 +208,7 @@
       "pronta-tv-28.jpg",
       "prato-35.jpg",
       "prato-38.jpg",
+      "pronta-raquete-18.jpg",
       "prato-37.jpg"
     ],
     "tv1_pizzas": [
@@ -214,12 +224,14 @@
       "pronta-tv-27.jpg",
       "pronta-raquete-03.jpg",
       "pronta-raquete-04.jpg",
+      "pronta-raquete-18.jpg",
       "pronta-raquete-05.jpg",
       "pronta-raquete-06.jpg",
       "pronta-tv-28.jpg"
     ],
     "tv3_pizzas": [
       "pronta-raquete-03.jpg",
+      "pronta-raquete-18.jpg",
       "pronta-tv-28.jpg",
       "pronta-raquete-04.jpg",
       "pronta-tv-26.jpg",
@@ -236,6 +248,7 @@
     ],
     "tv7_vitrine": [
       "pronta-tv-27.jpg",
+      "pronta-raquete-18.jpg",
       "pronta-tv-28.jpg",
       "pronta-tv-26.jpg",
       "pronta-tv-29.jpg",
@@ -259,7 +272,8 @@
       "pronta-tv-12.jpg",
       "pronta-tv-27.jpg",
       "pronta-tv-06.jpg",
-      "pronta-tv-24.jpg"
+      "pronta-tv-24.jpg",
+      "pronta-raquete-18.jpg"
     ],
     "tv4_almoco_util": [
       "pronta-tv-27.jpg",
@@ -267,6 +281,7 @@
       "promo-chuck-eye-roll.jpg",
       "pronta-tv-24.jpg",
       "pronta-tv-04.jpg",
+      "pronta-raquete-18.jpg",
       "pronta-tv-02.jpg",
       "pronta-tv-29.jpg",
       "pronta-tv-12.jpg",
@@ -285,6 +300,7 @@
       "pronta-tv-19.jpg",
       "pronta-tv-17.jpg",
       "pronta-tv-18.jpg",
+      "pronta-raquete-18.jpg",
       "prato-30.jpg",
       "pronta-tv-29.jpg",
       "pronta-tv-28.jpg",
@@ -302,6 +318,7 @@
       "pronta-raquete-01.jpg",
       "prato-30.jpg",
       "prato-21.jpg",
+      "pronta-raquete-18.jpg",
       "pronta-raquete-16.jpg",
       "pronta-tv-19.jpg",
       "pronta-tv-29.jpg",
@@ -320,6 +337,7 @@
       "pronta-raquete-02.jpg",
       "pronta-raquete-06.jpg",
       "pronta-raquete-04.jpg",
+      "pronta-raquete-18.jpg",
       "prato-21.jpg",
       "pronta-tv-29.jpg",
       "pronta-tv-26.jpg",
@@ -342,6 +360,7 @@
       "pronta-tv-24.jpg",
       "pronta-tv-26.jpg",
       "pronta-tv-06.jpg",
+      "pronta-raquete-18.jpg",
       "pronta-tv-09.jpg",
       "pronta-tv-03.jpg"
     ],
@@ -358,6 +377,7 @@
       "pronta-tv-27.jpg",
       "pronta-tv-18.jpg",
       "pronta-tv-24.jpg",
+      "pronta-raquete-18.jpg",
       "prato-30.jpg",
       "prato-16.jpg",
       "prato-21.jpg"
@@ -375,6 +395,7 @@
       "pronta-tv-27.jpg",
       "prato-21.jpg",
       "pronta-raquete-16.jpg",
+      "pronta-raquete-18.jpg",
       "pronta-tv-19.jpg",
       "pronta-tv-17.jpg",
       "pronta-tv-28.jpg"
@@ -392,6 +413,7 @@
       "pronta-tv-27.jpg",
       "pronta-raquete-04.jpg",
       "prato-21.jpg",
+      "pronta-raquete-18.jpg",
       "prato-16.jpg",
       "pronta-tv-28.jpg"
     ],
@@ -408,6 +430,7 @@
       "pronta-tv-09.jpg",
       "pronta-tv-26.jpg",
       "pronta-tv-03.jpg",
+      "pronta-raquete-18.jpg",
       "pronta-tv-24.jpg"
     ],
     "tv6_noite_util": [
@@ -425,6 +448,7 @@
       "pronta-tv-27.jpg",
       "pronta-raquete-16.jpg",
       "pronta-tv-19.jpg",
+      "pronta-raquete-18.jpg",
       "pronta-tv-17.jpg"
     ],
     "tv6_noite_fds": [
@@ -441,7 +465,8 @@
       "pronta-tv-26.jpg",
       "pronta-tv-27.jpg",
       "prato-21.jpg",
-      "prato-16.jpg"
+      "prato-16.jpg",
+      "pronta-raquete-18.jpg"
     ],
     "tv1_almoco_fds_pizzas": [
       "pronta-tv-22.jpg",
@@ -465,6 +490,7 @@
       "pronta-raquete-04.jpg",
       "pronta-tv-09.jpg",
       "pronta-raquete-05.jpg",
+      "pronta-raquete-18.jpg",
       "pronta-raquete-06.jpg",
       "pronta-tv-28.jpg"
     ],
@@ -488,12 +514,14 @@
       "pronta-tv-28.jpg",
       "prato-35.jpg",
       "prato-38.jpg",
-      "prato-37.jpg"
+      "prato-37.jpg",
+      "pronta-raquete-18.jpg"
     ],
     "tv3_almoco": [
       "pronta-tv-22.jpg",
       "promo-chuck-eye-roll.jpg",
       "pronta-tv-04.jpg",
+      "pronta-raquete-18.jpg",
       "pronta-raquete-03.jpg",
       "pronta-tv-28.jpg",
       "pronta-tv-02.jpg",
@@ -518,6 +546,7 @@
       "pronta-tv-27.jpg",
       "pronta-tv-22.jpg",
       "pronta-tv-04.jpg",
+      "pronta-raquete-18.jpg",
       "promo-chuck-eye-roll.jpg",
       "pronta-tv-28.jpg",
       "pronta-tv-02.jpg",
@@ -607,7 +636,7 @@
   },
   "videos": [],
   "regras": {
-    "_comentario": "o dono 01/12: pastel só à tarde (14-18h) e o dia inteiro nos feriados; virado só segunda e quinta (Wagyu acabou 01/12: fora de todas as TVs); Bobó de Camarão (pronta-tv-27, R$79) só depois das 14h (o dono, 01/12); o dono 03/12: pizzas e raquetes só a partir das 14h; precos = os da arvore (Rotolino 39 na foto x 49 no sistema, Frito al Mare fora de venda e Combo Pani Burger sem item: fora das TVs); 03/12 executivos conferidos com a arvore (Parm. Frango 42, Strog. Alcatra 46, Strog. Frango 42, Alfredo 44, Panqueca 39, Burro e Salvia 39) no almoco das TVs 1 fds, 3 e 7; 03/12 Filé de Peixe ao Limone R$52 (pronta-tv-29, conferido com a arvore: Almoco executivo) em todas as listas, ate 17h; o dono 04/12 12h: pastel (pronta-tv-26) de volta no almoco, so a partir das 14h, sem hora para acabar (e o dia todo nos feriados); o dono 04/12 18:4x: Pizza Dog (pronta-raquete-12, R$29 = arvore, Lanches) em todas as listas",
+    "_comentario": "o dono 01/12: pastel só à tarde (14-18h) e o dia inteiro nos feriados; virado só segunda e quinta (Wagyu acabou 01/12: fora de todas as TVs); Bobó de Camarão (pronta-tv-27, R$79) só depois das 14h (o dono, 01/12); o dono 03/12: pizzas e raquetes só a partir das 14h; precos = os da arvore (Rotolino 39 na foto x 49 no sistema, Frito al Mare fora de venda e Combo Pani Burger sem item: fora das TVs); 03/12 executivos conferidos com a arvore (Parm. Frango 42, Strog. Alcatra 46, Strog. Frango 42, Alfredo 44, Panqueca 39, Burro e Salvia 39) no almoco das TVs 1 fds, 3 e 7; 03/12 Filé de Peixe ao Limone R$52 (pronta-tv-29, conferido com a arvore: Almoco executivo) em todas as listas, ate 17h; o dono 04/12 12h: pastel (pronta-tv-26) de volta no almoco, so a partir das 14h, sem hora para acabar (e o dia todo nos feriados); o dono 04/12 18:4x: Pizza Dog (pronta-raquete-12, R$29 = arvore, Lanches) em todas as listas; o dono 04/12 18:5x: Combo Pani Burger R$59 sem o Especial Ferias (pronta-raquete-18 = raquete-11 repintada) em todas as listas, metade da volta longe do Pizza Dog",
     "pronta-tv-26.jpg": {
       "de": "14:00",
       "feriados": true
