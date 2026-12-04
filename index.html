@@ -351,15 +351,31 @@
     if (!slides.length) { timer = setTimeout(proximo, 2000); return; }
     const s = slides[indice % slides.length];
     indice = (indice + 1) % slides.length;
-    const entra = quadros[1 - ativo];
-    const sai = quadros[ativo];
-    entra.style.backgroundImage = "url('" + s.arquivo + "')";
-    requestAnimationFrame(() => {
-      entra.classList.add('visivel');
-      sai.classList.remove('visivel');
-      ativo = 1 - ativo;
+    // Só troca com a foto já carregada (o dono, 04/12: a TV nova no Wi-Fi mostrava partes em negro
+    // porque a foto entrava antes de chegar). Não carregou em 8 s: fica a atual e vai para a seguinte.
+    carregada(s.arquivo).then((ok) => {
+      if (!ok) { timer = setTimeout(proximo, 500); return; }
+      const entra = quadros[1 - ativo];
+      const sai = quadros[ativo];
+      entra.style.backgroundImage = "url('" + s.arquivo + "')";
+      requestAnimationFrame(() => {
+        entra.classList.add('visivel');
+        sai.classList.remove('visivel');
+        ativo = 1 - ativo;
+      });
+      timer = setTimeout(proximo, tempoDe(s) * 1000);
     });
-    timer = setTimeout(proximo, tempoDe(s) * 1000);
+  }
+  function carregada(arquivo) {
+    return new Promise((fim) => {
+      const im = new Image();
+      let pronto = false;
+      const acabar = (ok) => { if (!pronto) { pronto = true; clearTimeout(t); fim(ok); } };
+      const t = setTimeout(() => acabar(false), 8000);
+      im.onload = () => (im.decode ? im.decode() : Promise.resolve()).catch(() => {}).then(() => acabar(true));
+      im.onerror = () => acabar(false);
+      im.src = arquivo;
+    });
   }
 
   // ------------------------------------------------------------ conteúdo
