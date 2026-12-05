@@ -16,7 +16,7 @@
  *   .jpg      → cache primeiro (foto não muda de conteúdo, muda de nome)
  *   .json     → rede primeiro (é o que traz a programação nova), cache se falhar
  */
-const CACHE = 'larte-tv-v1';
+const CACHE = 'larte-tv-v2';
 const CASCA = ['./', './index.html'];
 
 /** Chave de cache sem o ?v=… que o player usa para furar cache do navegador. */
