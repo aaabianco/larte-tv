@@ -671,7 +671,7 @@
   },
   "videos": [],
   "regras": {
-    "_comentario": "o dono 01/12: pastel só à tarde (14-18h) e o dia inteiro nos feriados; virado só segunda e quinta (Wagyu acabou 01/12: fora de todas as TVs); Bobó de Camarão (pronta-tv-27, R$79) só depois das 14h (o dono, 01/12); o dono 03/12: pizzas e raquetes só a partir das 14h; precos = os da arvore (Rotolino 39 na foto x 49 no sistema, Frito al Mare fora de venda e Combo Pani Burger sem item: fora das TVs); 03/12 executivos conferidos com a arvore (Parm. Frango 42, Strog. Alcatra 46, Strog. Frango 42, Alfredo 44, Panqueca 39, Burro e Salvia 39) no almoco das TVs 1 fds, 3 e 7; 03/12 Filé de Peixe ao Limone R$52 (pronta-tv-29, conferido com a arvore: Almoco executivo) em todas as listas, ate 17h; o dono 04/12 12h: pastel (pronta-tv-26) de volta no almoco, so a partir das 14h, sem hora para acabar (e o dia todo nos feriados); o dono 04/12 18:4x: Pizza Dog (pronta-raquete-12, R$29 = arvore, Lanches) em todas as listas; o dono 04/12 18:5x: Combo Pani Burger R$59 sem o Especial Ferias (pronta-raquete-18 = raquete-11 repintada) em todas as listas, metade da volta longe do Pizza Dog; o dono 07/12: Bisteca à L'ancienne R$32 (prato-39-32 = prato-39 repintada; item Promo — Uma Bisteca à L'ancienne 180 g) alternando no almoço de dia útil das TVs 1, 2, 4, 5 e 6 (TVs 3 e 7 fora: a lista de almoço delas vale também no fim de semana)",
+    "_comentario": "o dono 01/12: pastel só à tarde (14-18h) e o dia inteiro nos feriados; virado só segunda e quinta (Wagyu acabou 01/12: fora de todas as TVs); Bobó de Camarão (pronta-tv-27, R$79) só depois das 14h (o dono, 01/12); o dono 03/12: pizzas e raquetes só a partir das 14h; precos = os da arvore (Rotolino 39 na foto x 49 no sistema, Frito al Mare fora de venda e Combo Pani Burger sem item: fora das TVs); 03/12 executivos conferidos com a arvore (Parm. Frango 42, Strog. Alcatra 46, Strog. Frango 42, Alfredo 44, Panqueca 39, Burro e Salvia 39) no almoco das TVs 1 fds, 3 e 7; 03/12 Filé de Peixe ao Limone R$52 (pronta-tv-29, conferido com a arvore: Almoco executivo) em todas as listas, ate 17h; o dono 04/12 12h: pastel (pronta-tv-26) de volta no almoco, so a partir das 14h, sem hora para acabar (e o dia todo nos feriados); o dono 04/12 18:4x: Pizza Dog (pronta-raquete-12, R$29 = arvore, Lanches) em todas as listas; o dono 04/12 18:5x: Combo Pani Burger R$59 sem o Especial Ferias (pronta-raquete-18 = raquete-11 repintada) em todas as listas, metade da volta longe do Pizza Dog; o dono 07/12: Bisteca à L'ancienne R$32 (prato-39-32 = prato-39 repintada; item Promo — Uma Bisteca à L'ancienne 180 g) alternando no almoço de dia útil das TVs 1, 2, 4, 5 e 6 (TVs 3 e 7 fora: a lista de almoço delas vale também no fim de semana); o dono 08/12 (feriado de Campinas): pastel e pizza nas TVs -> 2026-12-08 em feriados.json e pizzas/raquetes o dia todo nos feriados",
     "pronta-tv-26.jpg": {
       "de": "14:00",
       "feriados": true
@@ -686,22 +686,28 @@
       "de": "14:00"
     },
     "pronta-raquete-01.jpg": {
-      "de": "14:00"
+      "de": "14:00",
+      "feriados": true
     },
     "pronta-raquete-02-99.jpg": {
-      "de": "14:00"
+      "de": "14:00",
+      "feriados": true
     },
     "pronta-raquete-03.jpg": {
-      "de": "14:00"
+      "de": "14:00",
+      "feriados": true
     },
     "pronta-raquete-04-79.jpg": {
-      "de": "14:00"
+      "de": "14:00",
+      "feriados": true
     },
     "pronta-raquete-05.jpg": {
-      "de": "14:00"
+      "de": "14:00",
+      "feriados": true
     },
     "pronta-raquete-06.jpg": {
-      "de": "14:00"
+      "de": "14:00",
+      "feriados": true
     },
     "pronta-tv-29.jpg": {
       "dias": [
